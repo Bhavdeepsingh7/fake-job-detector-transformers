@@ -1,0 +1,4 @@
+fake_job_detector_model/
+.env
+__pycache__/
+.ipynb_checkpoints/
