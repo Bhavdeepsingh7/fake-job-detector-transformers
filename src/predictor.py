@@ -7,7 +7,7 @@ from src.risk_analyzer import (
     extract_risk_signals
 )
 
-MODEL_PATH = "fake_job_detector_model"
+MODEL_PATH = "bhavdeepsingh/fake_job_detector_model"
 
 tokenizer = AutoTokenizer.from_pretrained(
     MODEL_PATH
